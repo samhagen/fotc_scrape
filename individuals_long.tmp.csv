@@ -1,0 +1,901 @@
+team_id,team_name,workout,athlete_name,metric_label,metric_display,metric_seconds
+650543,GOLDENLINE ARMY,1,Evan Smith,Reps,392,
+650543,GOLDENLINE ARMY,1,Tracy Johnson,Reps,343,
+650543,GOLDENLINE ARMY,2,Evan Smith,Time,05:15,315.0
+650543,GOLDENLINE ARMY,2,Tracy Johnson,Time,05:11,311.0
+650543,GOLDENLINE ARMY,3,Evan Smith,Reps,60,
+650543,GOLDENLINE ARMY,3,Tracy Johnson,Reps,72,
+650543,GOLDENLINE ARMY,4,Evan Smith,Reps,535,
+650543,GOLDENLINE ARMY,4,Tracy Johnson,Reps,605,
+650543,GOLDENLINE ARMY,5,Evan Smith,Time,06:32,392.0
+650543,GOLDENLINE ARMY,5,Tracy Johnson,Time,06:10,370.0
+649260,WOD Would Jesus Do?,1,Brynn Carrick,Reps,339,
+649260,WOD Would Jesus Do?,1,Travis Moore,Reps,407,
+649260,WOD Would Jesus Do?,2,Brynn Carrick,Time,05:28,328.0
+649260,WOD Would Jesus Do?,2,Travis Moore,Time,05:04,304.0
+649260,WOD Would Jesus Do?,3,Brynn Carrick,Reps,49,
+649260,WOD Would Jesus Do?,3,Travis Moore,Reps,65,
+649260,WOD Would Jesus Do?,4,Brynn Carrick,Reps,533,
+649260,WOD Would Jesus Do?,4,Travis Moore,Reps,595,
+649260,WOD Would Jesus Do?,5,Brynn Carrick,Time,05:53,353.0
+649260,WOD Would Jesus Do?,5,Travis Moore,Time,06:20,380.0
+647302,Don't let Coach Down,1,DANIEL STERLING,Reps,374,
+647302,Don't let Coach Down,1,Reese Littlewood,Reps,336,
+647302,Don't let Coach Down,2,DANIEL STERLING,Time,05:15,315.0
+647302,Don't let Coach Down,2,Reese Littlewood,Time,05:01,301.0
+647302,Don't let Coach Down,3,DANIEL STERLING,Reps,54,
+647302,Don't let Coach Down,3,Reese Littlewood,Reps,71,
+647302,Don't let Coach Down,4,DANIEL STERLING,Reps,440,
+647302,Don't let Coach Down,4,Reese Littlewood,Reps,593,
+647302,Don't let Coach Down,5,DANIEL STERLING,Time,07:14,434.0
+647302,Don't let Coach Down,5,Reese Littlewood,Time,06:41,401.0
+633016,C4 Squad,1,Travis Wolfe,Reps,401,
+633016,C4 Squad,1,Lexi Colabianchi,Reps,321,
+633016,C4 Squad,2,Travis Wolfe,Time,04:52,292.0
+633016,C4 Squad,2,Lexi Colabianchi,Time,05:28,328.0
+633016,C4 Squad,3,Travis Wolfe,Reps,51,
+633016,C4 Squad,3,Lexi Colabianchi,Reps,50,
+633016,C4 Squad,4,Travis Wolfe,Reps,543,
+633016,C4 Squad,4,Lexi Colabianchi,Reps,547,
+633016,C4 Squad,5,Travis Wolfe,Time,06:48,408.0
+633016,C4 Squad,5,Lexi Colabianchi,Time,06:25,385.0
+634397,Disorganized Abmats,1,Ryan Brown,Reps,405,
+634397,Disorganized Abmats,1,Emily Sackett,Reps,322,
+634397,Disorganized Abmats,2,Ryan Brown,Time,05:02,302.0
+634397,Disorganized Abmats,2,Emily Sackett,Time,05:19,319.0
+634397,Disorganized Abmats,3,Ryan Brown,Reps,57,
+634397,Disorganized Abmats,3,Emily Sackett,Reps,54,
+634397,Disorganized Abmats,4,Ryan Brown,Reps,493,
+634397,Disorganized Abmats,4,Emily Sackett,Reps,548,
+634397,Disorganized Abmats,5,Ryan Brown,Time,06:51,411.0
+634397,Disorganized Abmats,5,Emily Sackett,Time,07:37,457.0
+633518,Jerk & Jiggle,1,Spencer Carl,Reps,410,
+633518,Jerk & Jiggle,1,Abigail Yant,Reps,315,
+633518,Jerk & Jiggle,2,Spencer Carl,Time,04:46,286.0
+633518,Jerk & Jiggle,2,Abigail Yant,Time,05:38,338.0
+633518,Jerk & Jiggle,3,Spencer Carl,Reps,62,
+633518,Jerk & Jiggle,3,Abigail Yant,Reps,39,
+633518,Jerk & Jiggle,4,Spencer Carl,Reps,580,
+633518,Jerk & Jiggle,4,Abigail Yant,Reps,483,
+633518,Jerk & Jiggle,5,Spencer Carl,Time,06:33,393.0
+633518,Jerk & Jiggle,5,Abigail Yant,Time,07:03,423.0
+640589,Palm Breakers,1,Artur Cabral,Reps,373,
+640589,Palm Breakers,1,Billie Dodd,Reps,322,
+640589,Palm Breakers,2,Artur Cabral,Time,05:21,321.0
+640589,Palm Breakers,2,Billie Dodd,Time,05:18,318.0
+640589,Palm Breakers,3,Artur Cabral,Reps,50,
+640589,Palm Breakers,3,Billie Dodd,Reps,70,
+640589,Palm Breakers,4,Artur Cabral,Reps,483,
+640589,Palm Breakers,4,Billie Dodd,Reps,537,
+640589,Palm Breakers,5,Artur Cabral,Time,08:31,511.0
+640589,Palm Breakers,5,Billie Dodd,Time,06:32,392.0
+619430,Old Friends,1,Bronwyn Stevens,Reps,361,
+619430,Old Friends,1,Wyatt Taylor,Reps,363,
+619430,Old Friends,2,Bronwyn Stevens,Time,05:08,308.0
+619430,Old Friends,2,Wyatt Taylor,Time,05:18,318.0
+619430,Old Friends,3,Bronwyn Stevens,Reps,42,
+619430,Old Friends,3,Wyatt Taylor,Reps,55,
+619430,Old Friends,4,Bronwyn Stevens,Reps,518,
+619430,Old Friends,4,Wyatt Taylor,Reps,460,
+619430,Old Friends,5,Bronwyn Stevens,Time,06:46,406.0
+619430,Old Friends,5,Wyatt Taylor,Time,06:21,381.0
+599207,Heart and Hustle CrossFit,1,Samantha Brown,Reps,315,
+599207,Heart and Hustle CrossFit,1,James Lewis,Reps,352,
+599207,Heart and Hustle CrossFit,2,Samantha Brown,Time,05:06,306.0
+599207,Heart and Hustle CrossFit,2,James Lewis,Time,05:26,326.0
+599207,Heart and Hustle CrossFit,3,Samantha Brown,Reps,50,
+599207,Heart and Hustle CrossFit,3,James Lewis,Reps,60,
+599207,Heart and Hustle CrossFit,4,Samantha Brown,Reps,527,
+599207,Heart and Hustle CrossFit,4,James Lewis,Reps,531,
+599207,Heart and Hustle CrossFit,5,Samantha Brown,Time,07:18,438.0
+599207,Heart and Hustle CrossFit,5,James Lewis,Time,06:37,397.0
+650839,The Bean Collection,1,Keegan Alvis,Reps,372,
+650839,The Bean Collection,1,Ava Georg,Reps,345,
+650839,The Bean Collection,2,Keegan Alvis,Time,05:21,321.0
+650839,The Bean Collection,2,Ava Georg,Time,05:15,315.0
+650839,The Bean Collection,3,Keegan Alvis,Reps,54,
+650839,The Bean Collection,3,Ava Georg,Reps,51,
+650839,The Bean Collection,4,Keegan Alvis,Reps,478,
+650839,The Bean Collection,4,Ava Georg,Reps,503,
+650839,The Bean Collection,5,Keegan Alvis,Time,07:08,428.0
+650839,The Bean Collection,5,Ava Georg,Time,07:23,443.0
+560299,TnT,1,TRAVIS FLANNIGAN,Reps,367,
+560299,TnT,1,Tori Garcia,Reps,315,
+560299,TnT,2,TRAVIS FLANNIGAN,Time,05:24,324.0
+560299,TnT,2,Tori Garcia,Time,05:24,324.0
+560299,TnT,3,TRAVIS FLANNIGAN,Reps,51,
+560299,TnT,3,Tori Garcia,Reps,58,
+560299,TnT,4,TRAVIS FLANNIGAN,Reps,475,
+560299,TnT,4,Tori Garcia,Reps,583,
+560299,TnT,5,TRAVIS FLANNIGAN,Time,07:27,447.0
+560299,TnT,5,Tori Garcia,Time,07:30,450.0
+621590,Lelabossdottir,1,Khalela el-naggar,Reps,335,
+621590,Lelabossdottir,1,Dillon Boss,Reps,340,
+621590,Lelabossdottir,2,Khalela el-naggar,Time,05:18,318.0
+621590,Lelabossdottir,2,Dillon Boss,Time,05:25,325.0
+621590,Lelabossdottir,3,Khalela el-naggar,Reps,58,
+621590,Lelabossdottir,3,Dillon Boss,Reps,40,
+621590,Lelabossdottir,4,Khalela el-naggar,Reps,540,
+621590,Lelabossdottir,4,Dillon Boss,Reps,534,
+621590,Lelabossdottir,5,Khalela el-naggar,Time,08:16,496.0
+621590,Lelabossdottir,5,Dillon Boss,Time,06:02,362.0
+633109,Midwest Crew,1,Jacob William,Reps,386,
+633109,Midwest Crew,1,Kacey Wells,Reps,316,
+633109,Midwest Crew,2,Jacob William,Time,05:23,323.0
+633109,Midwest Crew,2,Kacey Wells,Time,05:36,336.0
+633109,Midwest Crew,3,Jacob William,Reps,52,
+633109,Midwest Crew,3,Kacey Wells,Reps,44,
+633109,Midwest Crew,4,Jacob William,Reps,532,
+633109,Midwest Crew,4,Kacey Wells,Reps,534,
+633109,Midwest Crew,5,Jacob William,Time,07:36,456.0
+633109,Midwest Crew,5,Kacey Wells,Time,07:07,427.0
+566612,BDEnergy,1,Danielle Dunlap,Reps,302,
+566612,BDEnergy,1,Brandon Foor,Reps,368,
+566612,BDEnergy,2,Danielle Dunlap,Time,05:40,340.0
+566612,BDEnergy,2,Brandon Foor,Time,05:38,338.0
+566612,BDEnergy,3,Danielle Dunlap,Reps,58,
+566612,BDEnergy,3,Brandon Foor,Reps,60,
+566612,BDEnergy,4,Danielle Dunlap,Reps,534,
+566612,BDEnergy,4,Brandon Foor,Reps,592,
+566612,BDEnergy,5,Danielle Dunlap,Time,06:55,415.0
+566612,BDEnergy,5,Brandon Foor,Time,06:42,402.0
+651055,Yin and Yang,1,Syd Moskovitz,Reps,318,
+651055,Yin and Yang,1,Eric Bibb,Reps,384,
+651055,Yin and Yang,2,Syd Moskovitz,Time,05:40,340.0
+651055,Yin and Yang,2,Eric Bibb,Time,04:53,293.0
+651055,Yin and Yang,3,Syd Moskovitz,Reps,51,
+651055,Yin and Yang,3,Eric Bibb,Reps,48,
+651055,Yin and Yang,4,Syd Moskovitz,Reps,470,
+651055,Yin and Yang,4,Eric Bibb,Reps,529,
+651055,Yin and Yang,5,Syd Moskovitz,Time,06:39,399.0
+651055,Yin and Yang,5,Eric Bibb,Time,08:48,528.0
+651430,CrossFit Cadre,1,KIP SWEENEY,Reps,370,
+651430,CrossFit Cadre,1,Jenna  Head,Reps,324,
+651430,CrossFit Cadre,2,KIP SWEENEY,Time,05:33,333.0
+651430,CrossFit Cadre,2,Jenna  Head,Time,05:32,332.0
+651430,CrossFit Cadre,3,KIP SWEENEY,Reps,52,
+651430,CrossFit Cadre,3,Jenna  Head,Reps,50,
+651430,CrossFit Cadre,4,KIP SWEENEY,Reps,507,
+651430,CrossFit Cadre,4,Jenna  Head,Reps,518,
+651430,CrossFit Cadre,5,KIP SWEENEY,Time,07:32,452.0
+651430,CrossFit Cadre,5,Jenna  Head,Time,06:47,407.0
+645588,Still Thick and Tired,1,ABIGAIL KRUEGER,Reps,340,
+645588,Still Thick and Tired,1,MIKE MIKLUSICAK,Reps,362,
+645588,Still Thick and Tired,2,ABIGAIL KRUEGER,Time,05:12,312.0
+645588,Still Thick and Tired,2,MIKE MIKLUSICAK,Time,05:29,329.0
+645588,Still Thick and Tired,3,ABIGAIL KRUEGER,Reps,42,
+645588,Still Thick and Tired,3,MIKE MIKLUSICAK,Reps,50,
+645588,Still Thick and Tired,4,ABIGAIL KRUEGER,Reps,549,
+645588,Still Thick and Tired,4,MIKE MIKLUSICAK,Reps,486,
+645588,Still Thick and Tired,5,ABIGAIL KRUEGER,Time,08:02,482.0
+645588,Still Thick and Tired,5,MIKE MIKLUSICAK,Time,07:00,420.0
+651406,We’re just in our fun era,1,Kelsey Hays,Reps,328,
+651406,We’re just in our fun era,1,Matias Rodriguez,Reps,350,
+651406,We’re just in our fun era,2,Kelsey Hays,Time,04:57,297.0
+651406,We’re just in our fun era,2,Matias Rodriguez,Time,05:30,330.0
+651406,We’re just in our fun era,3,Kelsey Hays,Reps,56,
+651406,We’re just in our fun era,3,Matias Rodriguez,Reps,48,
+651406,We’re just in our fun era,4,Kelsey Hays,Reps,536,
+651406,We’re just in our fun era,4,Matias Rodriguez,Reps,474,
+651406,We’re just in our fun era,5,Kelsey Hays,Time,06:42,402.0
+651406,We’re just in our fun era,5,Matias Rodriguez,Time,09:29,569.0
+488215,Army Warrior Fitness Team,1,Andie Knox,Reps,309,
+488215,Army Warrior Fitness Team,1,JESSIE DIAZ,Reps,362,
+488215,Army Warrior Fitness Team,2,Andie Knox,Time,05:23,323.0
+488215,Army Warrior Fitness Team,2,JESSIE DIAZ,Time,05:20,320.0
+488215,Army Warrior Fitness Team,3,Andie Knox,Reps,44,
+488215,Army Warrior Fitness Team,3,JESSIE DIAZ,Reps,59,
+488215,Army Warrior Fitness Team,4,Andie Knox,Reps,525,
+488215,Army Warrior Fitness Team,4,JESSIE DIAZ,Reps,528,
+488215,Army Warrior Fitness Team,5,Andie Knox,Time,07:56,476.0
+488215,Army Warrior Fitness Team,5,JESSIE DIAZ,Time,07:45,465.0
+441272,Jolly Crew,1,Trenton Gove,Reps,371,
+441272,Jolly Crew,1,Sarah Macaskill,Reps,320,
+441272,Jolly Crew,2,Trenton Gove,Time,05:07,307.0
+441272,Jolly Crew,2,Sarah Macaskill,Time,05:30,330.0
+441272,Jolly Crew,3,Trenton Gove,Reps,51,
+441272,Jolly Crew,3,Sarah Macaskill,Reps,43,
+441272,Jolly Crew,4,Trenton Gove,Reps,491,
+441272,Jolly Crew,4,Sarah Macaskill,Reps,528,
+441272,Jolly Crew,5,Trenton Gove,Time,07:07,427.0
+441272,Jolly Crew,5,Sarah Macaskill,Time,08:08,488.0
+645272,Meniscally Challenged,1,Ryan Clarke,Reps,360,
+645272,Meniscally Challenged,1,NICOLE HUNT,Reps,305,
+645272,Meniscally Challenged,2,Ryan Clarke,Time,05:25,325.0
+645272,Meniscally Challenged,2,NICOLE HUNT,Time,05:38,338.0
+645272,Meniscally Challenged,3,Ryan Clarke,Reps,53,
+645272,Meniscally Challenged,3,NICOLE HUNT,Reps,48,
+645272,Meniscally Challenged,4,Ryan Clarke,Reps,488,
+645272,Meniscally Challenged,4,NICOLE HUNT,Reps,530,
+645272,Meniscally Challenged,5,Ryan Clarke,Time,06:16,376.0
+645272,Meniscally Challenged,5,NICOLE HUNT,Time,06:13,373.0
+651414,Delulu & Diesel,1,Delia Moises,Reps,329,
+651414,Delulu & Diesel,1,Landen Ryan,Reps,348,
+651414,Delulu & Diesel,2,Delia Moises,Time,05:04,304.0
+651414,Delulu & Diesel,2,Landen Ryan,Time,05:19,319.0
+651414,Delulu & Diesel,3,Delia Moises,Reps,41,
+651414,Delulu & Diesel,3,Landen Ryan,Reps,50,
+651414,Delulu & Diesel,4,Delia Moises,Reps,491,
+651414,Delulu & Diesel,4,Landen Ryan,Reps,420,
+651414,Delulu & Diesel,5,Delia Moises,Time,06:29,389.0
+651414,Delulu & Diesel,5,Landen Ryan,Time,08:34,514.0
+565167,Duddy Buddies,1,Nelson Slade,Reps,355,
+565167,Duddy Buddies,1,Loghan Thomas,Reps,348,
+565167,Duddy Buddies,2,Nelson Slade,Time,05:27,327.0
+565167,Duddy Buddies,2,Loghan Thomas,Time,05:16,316.0
+565167,Duddy Buddies,3,Nelson Slade,Reps,49,
+565167,Duddy Buddies,3,Loghan Thomas,Reps,49,
+565167,Duddy Buddies,4,Nelson Slade,Reps,472,
+565167,Duddy Buddies,4,Loghan Thomas,Reps,479,
+565167,Duddy Buddies,5,Nelson Slade,Time,11:55,715.0
+565167,Duddy Buddies,5,Loghan Thomas,Time,06:09,369.0
+650973,336 Young Bucks,1,Jake Stroud,Reps,366,
+650973,336 Young Bucks,1,Rachel Brown,Reps,311,
+650973,336 Young Bucks,2,Jake Stroud,Time,05:01,301.0
+650973,336 Young Bucks,2,Rachel Brown,Time,06:04,364.0
+650973,336 Young Bucks,3,Jake Stroud,Reps,52,
+650973,336 Young Bucks,3,Rachel Brown,Reps,44,
+650973,336 Young Bucks,4,Jake Stroud,Reps,537,
+650973,336 Young Bucks,4,Rachel Brown,Reps,428,
+650973,336 Young Bucks,5,Jake Stroud,Time,08:06,486.0
+650973,336 Young Bucks,5,Rachel Brown,Time,06:59,419.0
+633607,Krypton 6 7,1,Hayleigh Porrini,Reps,309,
+633607,Krypton 6 7,1,Redding Williams,Reps,376,
+633607,Krypton 6 7,2,Hayleigh Porrini,Time,05:57,357.0
+633607,Krypton 6 7,2,Redding Williams,Time,05:46,346.0
+633607,Krypton 6 7,3,Hayleigh Porrini,Reps,57,
+633607,Krypton 6 7,3,Redding Williams,Reps,63,
+633607,Krypton 6 7,4,Hayleigh Porrini,Reps,539,
+633607,Krypton 6 7,4,Redding Williams,Reps,512,
+633607,Krypton 6 7,5,Hayleigh Porrini,Time,12:48,768.0
+633607,Krypton 6 7,5,Redding Williams,Time,07:58,478.0
+651349,Gumption Grenades,1,Sarah Dehaven,Reps,315,
+651349,Gumption Grenades,1,Tony Colasurdo,Reps,347,
+651349,Gumption Grenades,2,Sarah Dehaven,Time,06:03,363.0
+651349,Gumption Grenades,2,Tony Colasurdo,Time,05:38,338.0
+651349,Gumption Grenades,3,Sarah Dehaven,Reps,45,
+651349,Gumption Grenades,3,Tony Colasurdo,Reps,64,
+651349,Gumption Grenades,4,Sarah Dehaven,Reps,471,
+651349,Gumption Grenades,4,Tony Colasurdo,Reps,585,
+651349,Gumption Grenades,5,Sarah Dehaven,Time,08:22,502.0
+651349,Gumption Grenades,5,Tony Colasurdo,Time,07:35,455.0
+560934,Peak 180 Legends,1,Katie Flood,Reps,314,
+560934,Peak 180 Legends,1,Ryan Quattropani,Reps,351,
+560934,Peak 180 Legends,2,Katie Flood,Time,05:52,352.0
+560934,Peak 180 Legends,2,Ryan Quattropani,Time,05:46,346.0
+560934,Peak 180 Legends,3,Katie Flood,Reps,54,
+560934,Peak 180 Legends,3,Ryan Quattropani,Reps,57,
+560934,Peak 180 Legends,4,Katie Flood,Reps,485,
+560934,Peak 180 Legends,4,Ryan Quattropani,Reps,525,
+560934,Peak 180 Legends,5,Katie Flood,Time,07:31,451.0
+560934,Peak 180 Legends,5,Ryan Quattropani,Time,08:25,505.0
+650654,UPCF,1,Cassandra Joyce,Reps,305,
+650654,UPCF,1,Daniel Bracken,Reps,371,
+650654,UPCF,2,Cassandra Joyce,Time,05:21,321.0
+650654,UPCF,2,Daniel Bracken,Time,05:57,357.0
+650654,UPCF,3,Cassandra Joyce,Reps,37,
+650654,UPCF,3,Daniel Bracken,Reps,55,
+650654,UPCF,4,Cassandra Joyce,Reps,427,
+650654,UPCF,4,Daniel Bracken,Reps,531,
+650654,UPCF,5,Cassandra Joyce,Time,07:33,453.0
+650654,UPCF,5,Daniel Bracken,Time,07:15,435.0
+550423,CF Carrollton,1,Kelsey Williams,Reps,314,
+550423,CF Carrollton,1,Blake Mason,Reps,360,
+550423,CF Carrollton,2,Kelsey Williams,Time,05:41,341.0
+550423,CF Carrollton,2,Blake Mason,Time,05:08,308.0
+550423,CF Carrollton,3,Kelsey Williams,Reps,48,
+550423,CF Carrollton,3,Blake Mason,Reps,49,
+550423,CF Carrollton,4,Kelsey Williams,Reps,526,
+550423,CF Carrollton,4,Blake Mason,Reps,494,
+550423,CF Carrollton,5,Kelsey Williams,Time,11:24,684.0
+550423,CF Carrollton,5,Blake Mason,Time,10:56,656.0
+644974,Apex,1,Jared Garlow,Reps,349,
+644974,Apex,1,Chandler Garlow,Reps,326,
+644974,Apex,2,Jared Garlow,Time,05:17,317.0
+644974,Apex,2,Chandler Garlow,Time,05:39,339.0
+644974,Apex,3,Jared Garlow,Reps,50,
+644974,Apex,3,Chandler Garlow,Reps,39,
+644974,Apex,4,Jared Garlow,Reps,475,
+644974,Apex,4,Chandler Garlow,Reps,485,
+644974,Apex,5,Jared Garlow,Time,09:35,575.0
+644974,Apex,5,Chandler Garlow,Time,06:45,405.0
+648984,CrossFit Hightide,1,Ryan Huston,Reps,363,
+648984,CrossFit Hightide,1,Macy Fennell,Reps,299,
+648984,CrossFit Hightide,2,Ryan Huston,Time,05:28,328.0
+648984,CrossFit Hightide,2,Macy Fennell,Time,05:55,355.0
+648984,CrossFit Hightide,3,Ryan Huston,Reps,62,
+648984,CrossFit Hightide,3,Macy Fennell,Reps,40,
+648984,CrossFit Hightide,4,Ryan Huston,Reps,544,
+648984,CrossFit Hightide,4,Macy Fennell,Reps,472,
+648984,CrossFit Hightide,5,Ryan Huston,Time,07:38,458.0
+648984,CrossFit Hightide,5,Macy Fennell,Time,09:00,540.0
+651439,Paige and Bailey,1,Paige Price,Reps,297,
+651439,Paige and Bailey,1,Bailey Macdonald,Reps,376,
+651439,Paige and Bailey,2,Paige Price,Time,05:26,326.0
+651439,Paige and Bailey,2,Bailey Macdonald,Time,05:37,337.0
+651439,Paige and Bailey,3,Paige Price,Reps,43,
+651439,Paige and Bailey,3,Bailey Macdonald,Reps,53,
+651439,Paige and Bailey,4,Paige Price,Reps,480,
+651439,Paige and Bailey,4,Bailey Macdonald,Reps,490,
+651439,Paige and Bailey,5,Paige Price,Time,12:02,722.0
+651439,Paige and Bailey,5,Bailey Macdonald,Time,07:02,422.0
+651392,Krypton athletics,1,AUTUMN MONGOLD,Reps,309,
+651392,Krypton athletics,1,Braden Footer,Reps,352,
+651392,Krypton athletics,2,AUTUMN MONGOLD,Time,05:45,345.0
+651392,Krypton athletics,2,Braden Footer,Time,05:42,342.0
+651392,Krypton athletics,3,AUTUMN MONGOLD,Reps,40,
+651392,Krypton athletics,3,Braden Footer,Reps,48,
+651392,Krypton athletics,4,AUTUMN MONGOLD,Reps,471,
+651392,Krypton athletics,4,Braden Footer,Reps,540,
+651392,Krypton athletics,5,AUTUMN MONGOLD,Time,06:46,406.0
+651392,Krypton athletics,5,Braden Footer,Time,08:03,483.0
+636184,Uncle Buckets and Lil' Ruckus,1,Addison Woosley,Reps,309,
+636184,Uncle Buckets and Lil' Ruckus,1,Kolbe Card,Reps,357,
+636184,Uncle Buckets and Lil' Ruckus,2,Addison Woosley,Time,05:21,321.0
+636184,Uncle Buckets and Lil' Ruckus,2,Kolbe Card,Time,05:06,306.0
+636184,Uncle Buckets and Lil' Ruckus,3,Addison Woosley,Reps,36,
+636184,Uncle Buckets and Lil' Ruckus,3,Kolbe Card,Reps,44,
+636184,Uncle Buckets and Lil' Ruckus,4,Addison Woosley,Reps,486,
+636184,Uncle Buckets and Lil' Ruckus,4,Kolbe Card,Reps,421,
+636184,Uncle Buckets and Lil' Ruckus,5,Addison Woosley,Time,07:16,436.0
+636184,Uncle Buckets and Lil' Ruckus,5,Kolbe Card,Time,09:08,548.0
+649471,Zoar Fitness,1,Cheryl Xiang,Reps,331,
+649471,Zoar Fitness,1,Sam Hagen,Reps,352,
+649471,Zoar Fitness,2,Cheryl Xiang,Time,05:38,338.0
+649471,Zoar Fitness,2,Sam Hagen,Time,05:22,322.0
+649471,Zoar Fitness,3,Cheryl Xiang,Reps,32,
+649471,Zoar Fitness,3,Sam Hagen,Reps,51,
+649471,Zoar Fitness,4,Cheryl Xiang,Reps,440,
+649471,Zoar Fitness,4,Sam Hagen,Reps,501,
+649471,Zoar Fitness,5,Cheryl Xiang,Time,09:24,564.0
+649471,Zoar Fitness,5,Sam Hagen,Time,08:55,535.0
+565493,BUFFFF BEAR’S,1,River Moore 🦍,Reps,382,
+565493,BUFFFF BEAR’S,1,Kirsten Kelly 🦍,Reps,280,
+565493,BUFFFF BEAR’S,2,River Moore 🦍,Time,05:18,318.0
+565493,BUFFFF BEAR’S,2,Kirsten Kelly 🦍,Time,05:41,341.0
+565493,BUFFFF BEAR’S,3,River Moore 🦍,Reps,49,
+565493,BUFFFF BEAR’S,3,Kirsten Kelly 🦍,Reps,36,
+565493,BUFFFF BEAR’S,4,River Moore 🦍,Reps,533,
+565493,BUFFFF BEAR’S,4,Kirsten Kelly 🦍,Reps,430,
+565493,BUFFFF BEAR’S,5,River Moore 🦍,Time,06:44,404.0
+565493,BUFFFF BEAR’S,5,Kirsten Kelly 🦍,Time,09:21,561.0
+370114,CAMFAM,1,Hannah Cameron,Reps,301,
+370114,CAMFAM,1,Samuel Cameron,Reps,369,
+370114,CAMFAM,2,Hannah Cameron,Time,05:58,358.0
+370114,CAMFAM,2,Samuel Cameron,Time,05:34,334.0
+370114,CAMFAM,3,Hannah Cameron,Reps,43,
+370114,CAMFAM,3,Samuel Cameron,Reps,52,
+370114,CAMFAM,4,Hannah Cameron,Reps,486,
+370114,CAMFAM,4,Samuel Cameron,Reps,488,
+370114,CAMFAM,5,Hannah Cameron,Time,08:06,486.0
+370114,CAMFAM,5,Samuel Cameron,Time,08:30,510.0
+651172,That Don’t Impress Me Much,1,Zack Taylor,Reps,359,
+651172,That Don’t Impress Me Much,1,Katrina Chapman,Reps,302,
+651172,That Don’t Impress Me Much,2,Zack Taylor,Time,05:19,319.0
+651172,That Don’t Impress Me Much,2,Katrina Chapman,Time,05:20,320.0
+651172,That Don’t Impress Me Much,3,Zack Taylor,Reps,50,
+651172,That Don’t Impress Me Much,3,Katrina Chapman,Reps,37,
+651172,That Don’t Impress Me Much,4,Zack Taylor,Reps,465,
+651172,That Don’t Impress Me Much,4,Katrina Chapman,Reps,422,
+651172,That Don’t Impress Me Much,5,Zack Taylor,Time,07:45,465.0
+651172,That Don’t Impress Me Much,5,Katrina Chapman,Time,07:56,476.0
+633859,Little Thunder,1,Ryan Small,Reps,361,
+633859,Little Thunder,1,Chelsea Raineri,Reps,289,
+633859,Little Thunder,2,Ryan Small,Time,05:28,328.0
+633859,Little Thunder,2,Chelsea Raineri,Time,05:24,324.0
+633859,Little Thunder,3,Ryan Small,Reps,54,
+633859,Little Thunder,3,Chelsea Raineri,Reps,57,
+633859,Little Thunder,4,Ryan Small,Reps,415,
+633859,Little Thunder,4,Chelsea Raineri,Reps,481,
+633859,Little Thunder,5,Ryan Small,Time,11:07,667.0
+633859,Little Thunder,5,Chelsea Raineri,Time,07:29,449.0
+652078,The Movement Collective 2.0,1,Lee Pinkham,Reps,370,
+652078,The Movement Collective 2.0,1,Chloe Alfieri,Reps,323,
+652078,The Movement Collective 2.0,2,Lee Pinkham,Time,05:22,322.0
+652078,The Movement Collective 2.0,2,Chloe Alfieri,Time,05:21,321.0
+652078,The Movement Collective 2.0,3,Lee Pinkham,Reps,41,
+652078,The Movement Collective 2.0,3,Chloe Alfieri,Reps,30,
+652078,The Movement Collective 2.0,4,Lee Pinkham,Reps,450,
+652078,The Movement Collective 2.0,4,Chloe Alfieri,Reps,431,
+652078,The Movement Collective 2.0,5,Lee Pinkham,Time,09:21,561.0
+652078,The Movement Collective 2.0,5,Chloe Alfieri,Time,07:31,451.0
+650577,CrossFit Conquest,1,Sydney Witter,Reps,341,
+650577,CrossFit Conquest,1,Harry Venis,Reps,341,
+650577,CrossFit Conquest,2,Sydney Witter,Time,05:16,316.0
+650577,CrossFit Conquest,2,Harry Venis,Time,06:02,362.0
+650577,CrossFit Conquest,3,Sydney Witter,Reps,52,
+650577,CrossFit Conquest,3,Harry Venis,Reps,40,
+650577,CrossFit Conquest,4,Sydney Witter,Reps,510,
+650577,CrossFit Conquest,4,Harry Venis,Reps,421,
+650577,CrossFit Conquest,5,Sydney Witter,Time,06:12,372.0
+650577,CrossFit Conquest,5,Harry Venis,Time,14:11,851.0
+412095,Fire Ants,1,Gabby Hechtman,Reps,309,
+412095,Fire Ants,1,Zachary Salters,Reps,319,
+412095,Fire Ants,2,Gabby Hechtman,Time,05:40,340.0
+412095,Fire Ants,2,Zachary Salters,Time,05:27,327.0
+412095,Fire Ants,3,Gabby Hechtman,Reps,55,
+412095,Fire Ants,3,Zachary Salters,Reps,47,
+412095,Fire Ants,4,Gabby Hechtman,Reps,540,
+412095,Fire Ants,4,Zachary Salters,Reps,400,
+412095,Fire Ants,5,Gabby Hechtman,Time,07:03,423.0
+412095,Fire Ants,5,Zachary Salters,Time,10:06,606.0
+650296,endless goosery,1,Kj Johnson,Reps,373,
+650296,endless goosery,1,Isabella Barclay,Reps,320,
+650296,endless goosery,2,Kj Johnson,Time,05:16,316.0
+650296,endless goosery,2,Isabella Barclay,Time,05:38,338.0
+650296,endless goosery,3,Kj Johnson,Reps,48,
+650296,endless goosery,3,Isabella Barclay,Reps,43,
+650296,endless goosery,4,Kj Johnson,Reps,456,
+650296,endless goosery,4,Isabella Barclay,Reps,415,
+650296,endless goosery,5,Kj Johnson,Time,10:57,657.0
+650296,endless goosery,5,Isabella Barclay,Time,12:16,736.0
+651384,CrossFit Rutherford,1,Benjamin Holland,Reps,343,
+651384,CrossFit Rutherford,1,Gabriella Weiss,Reps,324,
+651384,CrossFit Rutherford,2,Benjamin Holland,Time,05:44,344.0
+651384,CrossFit Rutherford,2,Gabriella Weiss,Time,05:18,318.0
+651384,CrossFit Rutherford,3,Benjamin Holland,Reps,32,
+651384,CrossFit Rutherford,3,Gabriella Weiss,Reps,49,
+651384,CrossFit Rutherford,4,Benjamin Holland,Reps,376,
+651384,CrossFit Rutherford,4,Gabriella Weiss,Reps,527,
+651384,CrossFit Rutherford,5,Benjamin Holland,Time,09:59,599.0
+651384,CrossFit Rutherford,5,Gabriella Weiss,Time,06:45,405.0
+650630,BIG X & THE LUNG,1,Leah Frawley,Reps,296,
+650630,BIG X & THE LUNG,1,Frank Mastroianni,Reps,366,
+650630,BIG X & THE LUNG,2,Leah Frawley,Time,06:25,385.0
+650630,BIG X & THE LUNG,2,Frank Mastroianni,Time,05:00,300.0
+650630,BIG X & THE LUNG,3,Leah Frawley,Reps,20,
+650630,BIG X & THE LUNG,3,Frank Mastroianni,Reps,53,
+650630,BIG X & THE LUNG,4,Leah Frawley,Reps,424,
+650630,BIG X & THE LUNG,4,Frank Mastroianni,Reps,557,
+650630,BIG X & THE LUNG,5,Leah Frawley,Time,12:20,740.0
+650630,BIG X & THE LUNG,5,Frank Mastroianni,Time,06:43,403.0
+633795,Odin Valor,1,Courtney Fike,Reps,307,
+633795,Odin Valor,1,Jeremy Jarvis,Reps,345,
+633795,Odin Valor,2,Courtney Fike,Time,05:55,355.0
+633795,Odin Valor,2,Jeremy Jarvis,Time,05:42,342.0
+633795,Odin Valor,3,Courtney Fike,Reps,44,
+633795,Odin Valor,3,Jeremy Jarvis,Reps,41,
+633795,Odin Valor,4,Courtney Fike,Reps,482,
+633795,Odin Valor,4,Jeremy Jarvis,Reps,432,
+633795,Odin Valor,5,Courtney Fike,Time,07:51,471.0
+633795,Odin Valor,5,Jeremy Jarvis,Time,09:32,572.0
+319893,CrossFit Eclipse,1,Derek Nelson,Reps,360,
+319893,CrossFit Eclipse,1,Lindsey Smith,Reps,311,
+319893,CrossFit Eclipse,2,Derek Nelson,Time,05:49,349.0
+319893,CrossFit Eclipse,2,Lindsey Smith,Time,06:24,384.0
+319893,CrossFit Eclipse,3,Derek Nelson,Reps,62,
+319893,CrossFit Eclipse,3,Lindsey Smith,Reps,31,
+319893,CrossFit Eclipse,4,Derek Nelson,Reps,495,
+319893,CrossFit Eclipse,4,Lindsey Smith,Reps,437,
+319893,CrossFit Eclipse,5,Derek Nelson,Time,12:37,757.0
+319893,CrossFit Eclipse,5,Lindsey Smith,Time,08:18,498.0
+648147,We’ve Never Met,1,ALLY CONCETTI,Reps,309,
+648147,We’ve Never Met,1,Jack Mccormack,Reps,355,
+648147,We’ve Never Met,2,ALLY CONCETTI,Time,05:39,339.0
+648147,We’ve Never Met,2,Jack Mccormack,Time,06:07,367.0
+648147,We’ve Never Met,3,ALLY CONCETTI,Reps,52,
+648147,We’ve Never Met,3,Jack Mccormack,Reps,38,
+648147,We’ve Never Met,4,ALLY CONCETTI,Reps,518,
+648147,We’ve Never Met,4,Jack Mccormack,Reps,454,
+648147,We’ve Never Met,5,ALLY CONCETTI,Time,09:48,588.0
+648147,We’ve Never Met,5,Jack Mccormack,Time,12:50,770.0
+650222,The Mountaineers,1,Stephen Paige,Reps,315,
+650222,The Mountaineers,1,Angela Krywanczyk,Reps,327,
+650222,The Mountaineers,2,Stephen Paige,Time,05:47,347.0
+650222,The Mountaineers,2,Angela Krywanczyk,Time,05:27,327.0
+650222,The Mountaineers,3,Stephen Paige,Reps,47,
+650222,The Mountaineers,3,Angela Krywanczyk,Reps,50,
+650222,The Mountaineers,4,Stephen Paige,Reps,370,
+650222,The Mountaineers,4,Angela Krywanczyk,Reps,480,
+650222,The Mountaineers,5,Stephen Paige,Time,14:14,854.0
+650222,The Mountaineers,5,Angela Krywanczyk,Time,07:12,432.0
+632933,Ape-X,1,Jordan Schuck,Reps,324,
+632933,Ape-X,1,Ricky Netherton,Reps,343,
+632933,Ape-X,2,Jordan Schuck,Time,05:43,343.0
+632933,Ape-X,2,Ricky Netherton,Time,05:20,320.0
+632933,Ape-X,3,Jordan Schuck,Reps,22,
+632933,Ape-X,3,Ricky Netherton,Reps,40,
+632933,Ape-X,4,Jordan Schuck,Reps,375,
+632933,Ape-X,4,Ricky Netherton,Reps,380,
+632933,Ape-X,5,Jordan Schuck,Time,08:14,494.0
+632933,Ape-X,5,Ricky Netherton,Time,07:42,462.0
+517099,Vertical Victims,1,Mercy Granell,Reps,278,
+517099,Vertical Victims,1,JOSH LAFFERTY,Reps,312,
+517099,Vertical Victims,2,Mercy Granell,Time,05:15,315.0
+517099,Vertical Victims,2,JOSH LAFFERTY,Time,05:20,320.0
+517099,Vertical Victims,3,Mercy Granell,Reps,43,
+517099,Vertical Victims,3,JOSH LAFFERTY,Reps,63,
+517099,Vertical Victims,4,Mercy Granell,Reps,426,
+517099,Vertical Victims,4,JOSH LAFFERTY,Reps,432,
+517099,Vertical Victims,5,Mercy Granell,Time,-,
+517099,Vertical Victims,5,JOSH LAFFERTY,Time,-,
+633014,RAW Training M.A.,1,Abe Ezel,Reps,337,
+633014,RAW Training M.A.,1,Mikayla Vecchio,Reps,319,
+633014,RAW Training M.A.,2,Abe Ezel,Time,06:03,363.0
+633014,RAW Training M.A.,2,Mikayla Vecchio,Time,05:24,324.0
+633014,RAW Training M.A.,3,Abe Ezel,Reps,15,
+633014,RAW Training M.A.,3,Mikayla Vecchio,Reps,51,
+633014,RAW Training M.A.,4,Abe Ezel,Reps,423,
+633014,RAW Training M.A.,4,Mikayla Vecchio,Reps,540,
+633014,RAW Training M.A.,5,Abe Ezel,Time,10:35,635.0
+633014,RAW Training M.A.,5,Mikayla Vecchio,Time,08:03,483.0
+647755,#FinsUp,1,SAMMY NALLEY,Reps,307,
+647755,#FinsUp,1,Nick Shappee,Reps,307,
+647755,#FinsUp,2,SAMMY NALLEY,Time,06:07,367.0
+647755,#FinsUp,2,Nick Shappee,Time,07:45,465.0
+647755,#FinsUp,3,SAMMY NALLEY,Reps,59,
+647755,#FinsUp,3,Nick Shappee,Reps,39,
+647755,#FinsUp,4,SAMMY NALLEY,Reps,508,
+647755,#FinsUp,4,Nick Shappee,Reps,371,
+647755,#FinsUp,5,SAMMY NALLEY,Time,06:09,369.0
+647755,#FinsUp,5,Nick Shappee,Time,09:08,548.0
+559304,Sour Snatch Kids,1,Savannah D’Ascenzo,Reps,323,
+559304,Sour Snatch Kids,1,John Wallace,Reps,359,
+559304,Sour Snatch Kids,2,Savannah D’Ascenzo,Time,06:17,377.0
+559304,Sour Snatch Kids,2,John Wallace,Time,05:57,357.0
+559304,Sour Snatch Kids,3,Savannah D’Ascenzo,Reps,41,
+559304,Sour Snatch Kids,3,John Wallace,Reps,40,
+559304,Sour Snatch Kids,4,Savannah D’Ascenzo,Reps,470,
+559304,Sour Snatch Kids,4,John Wallace,Reps,473,
+559304,Sour Snatch Kids,5,Savannah D’Ascenzo,Time,13:43,823.0
+559304,Sour Snatch Kids,5,John Wallace,Time,14:09,849.0
+651360,The baby lions,1,Joshua Denno,Reps,343,
+651360,The baby lions,1,Marissa Kelker,Reps,285,
+651360,The baby lions,2,Joshua Denno,Time,06:18,378.0
+651360,The baby lions,2,Marissa Kelker,Time,05:20,320.0
+651360,The baby lions,3,Joshua Denno,Reps,42,
+651360,The baby lions,3,Marissa Kelker,Reps,30,
+651360,The baby lions,4,Joshua Denno,Reps,482,
+651360,The baby lions,4,Marissa Kelker,Reps,423,
+651360,The baby lions,5,Joshua Denno,Time,06:57,417.0
+651360,The baby lions,5,Marissa Kelker,Time,08:44,524.0
+648931,Burpee Buddies,1,Ryan Owen,Reps,361,
+648931,Burpee Buddies,1,Abigail Raynor,Reps,272,
+648931,Burpee Buddies,2,Ryan Owen,Time,05:37,337.0
+648931,Burpee Buddies,2,Abigail Raynor,Time,05:32,332.0
+648931,Burpee Buddies,3,Ryan Owen,Reps,41,
+648931,Burpee Buddies,3,Abigail Raynor,Reps,33,
+648931,Burpee Buddies,4,Ryan Owen,Reps,407,
+648931,Burpee Buddies,4,Abigail Raynor,Reps,417,
+648931,Burpee Buddies,5,Ryan Owen,Time,06:27,387.0
+648931,Burpee Buddies,5,Abigail Raynor,Time,09:47,587.0
+633019,Hard thrusts and Dirty Jerks,1,Joshua Fernandez,Reps,321,
+633019,Hard thrusts and Dirty Jerks,1,Katrina Laclair,Reps,305,
+633019,Hard thrusts and Dirty Jerks,2,Joshua Fernandez,Time,05:38,338.0
+633019,Hard thrusts and Dirty Jerks,2,Katrina Laclair,Time,05:42,342.0
+633019,Hard thrusts and Dirty Jerks,3,Joshua Fernandez,Reps,42,
+633019,Hard thrusts and Dirty Jerks,3,Katrina Laclair,Reps,38,
+633019,Hard thrusts and Dirty Jerks,4,Joshua Fernandez,Reps,453,
+633019,Hard thrusts and Dirty Jerks,4,Katrina Laclair,Reps,485,
+633019,Hard thrusts and Dirty Jerks,5,Joshua Fernandez,Time,09:30,570.0
+633019,Hard thrusts and Dirty Jerks,5,Katrina Laclair,Time,09:42,582.0
+650825,Meet the Parents,1,Kevin Day,Reps,357,
+650825,Meet the Parents,1,Amber Day,Reps,315,
+650825,Meet the Parents,2,Kevin Day,Time,05:24,324.0
+650825,Meet the Parents,2,Amber Day,Time,05:32,332.0
+650825,Meet the Parents,3,Kevin Day,Reps,50,
+650825,Meet the Parents,3,Amber Day,Reps,10,
+650825,Meet the Parents,4,Kevin Day,Reps,445,
+650825,Meet the Parents,4,Amber Day,Reps,419,
+650825,Meet the Parents,5,Kevin Day,Time,09:43,583.0
+650825,Meet the Parents,5,Amber Day,Time,15:14,914.0
+651388,Coasting into Masters,1,ANDREW FARRIS,Reps,341,
+651388,Coasting into Masters,1,Jillian Archibald,Reps,262,
+651388,Coasting into Masters,2,ANDREW FARRIS,Time,05:27,327.0
+651388,Coasting into Masters,2,Jillian Archibald,Time,05:47,347.0
+651388,Coasting into Masters,3,ANDREW FARRIS,Reps,53,
+651388,Coasting into Masters,3,Jillian Archibald,Reps,22,
+651388,Coasting into Masters,4,ANDREW FARRIS,Reps,495,
+651388,Coasting into Masters,4,Jillian Archibald,Reps,374,
+651388,Coasting into Masters,5,ANDREW FARRIS,Time,08:15,495.0
+651388,Coasting into Masters,5,Jillian Archibald,Time,10:56,656.0
+647945,Engine and Tank,1,Brandon Lineberry,Reps,346,
+647945,Engine and Tank,1,Morgan Lineberry,Reps,306,
+647945,Engine and Tank,2,Brandon Lineberry,Time,05:45,345.0
+647945,Engine and Tank,2,Morgan Lineberry,Time,05:49,349.0
+647945,Engine and Tank,3,Brandon Lineberry,Reps,48,
+647945,Engine and Tank,3,Morgan Lineberry,Reps,18,
+647945,Engine and Tank,4,Brandon Lineberry,Reps,477,
+647945,Engine and Tank,4,Morgan Lineberry,Reps,378,
+647945,Engine and Tank,5,Brandon Lineberry,Time,08:05,485.0
+647945,Engine and Tank,5,Morgan Lineberry,Time,09:52,592.0
+651328,Tactical Tlacuaches,1,Jordan Sessions,Reps,301,
+651328,Tactical Tlacuaches,1,MASON BELK,Reps,353,
+651328,Tactical Tlacuaches,2,Jordan Sessions,Time,06:03,363.0
+651328,Tactical Tlacuaches,2,MASON BELK,Time,06:49,409.0
+651328,Tactical Tlacuaches,3,Jordan Sessions,Reps,23,
+651328,Tactical Tlacuaches,3,MASON BELK,Reps,51,
+651328,Tactical Tlacuaches,4,Jordan Sessions,Reps,383,
+651328,Tactical Tlacuaches,4,MASON BELK,Reps,539,
+651328,Tactical Tlacuaches,5,Jordan Sessions,Time,12:31,751.0
+651328,Tactical Tlacuaches,5,MASON BELK,Time,07:42,462.0
+638586,“Not A Date”,1,Mary Kozik,Reps,323,
+638586,“Not A Date”,1,Garrison Matthews,Reps,304,
+638586,“Not A Date”,2,Mary Kozik,Time,05:33,333.0
+638586,“Not A Date”,2,Garrison Matthews,Time,06:04,364.0
+638586,“Not A Date”,3,Mary Kozik,Reps,32,
+638586,“Not A Date”,3,Garrison Matthews,Reps,42,
+638586,“Not A Date”,4,Mary Kozik,Reps,419,
+638586,“Not A Date”,4,Garrison Matthews,Reps,419,
+638586,“Not A Date”,5,Mary Kozik,Time,09:35,575.0
+638586,“Not A Date”,5,Garrison Matthews,Time,08:05,485.0
+649886,Ambiguous Panda Ninjas,1,Lilly Baughan,Reps,317,
+649886,Ambiguous Panda Ninjas,1,Matt Fitzgerald,Reps,340,
+649886,Ambiguous Panda Ninjas,2,Lilly Baughan,Time,05:48,348.0
+649886,Ambiguous Panda Ninjas,2,Matt Fitzgerald,Time,05:48,348.0
+649886,Ambiguous Panda Ninjas,3,Lilly Baughan,Reps,31,
+649886,Ambiguous Panda Ninjas,3,Matt Fitzgerald,Reps,39,
+649886,Ambiguous Panda Ninjas,4,Lilly Baughan,Reps,372,
+649886,Ambiguous Panda Ninjas,4,Matt Fitzgerald,Reps,419,
+649886,Ambiguous Panda Ninjas,5,Lilly Baughan,Time,09:10,550.0
+649886,Ambiguous Panda Ninjas,5,Matt Fitzgerald,Time,09:27,567.0
+650698,Run like the winded,1,Cameron Mastromarino,Reps,343,
+650698,Run like the winded,1,Alexandra Rizzo,Reps,301,
+650698,Run like the winded,2,Cameron Mastromarino,Time,05:23,323.0
+650698,Run like the winded,2,Alexandra Rizzo,Time,07:43,463.0
+650698,Run like the winded,3,Cameron Mastromarino,Reps,48,
+650698,Run like the winded,3,Alexandra Rizzo,Reps,35,
+650698,Run like the winded,4,Cameron Mastromarino,Reps,436,
+650698,Run like the winded,4,Alexandra Rizzo,Reps,426,
+650698,Run like the winded,5,Cameron Mastromarino,Time,08:46,526.0
+650698,Run like the winded,5,Alexandra Rizzo,Time,09:36,576.0
+633238,Slim Possible,1,Tori Wheatley,Reps,322,
+633238,Slim Possible,1,Mike Holliman,Reps,360,
+633238,Slim Possible,2,Tori Wheatley,Time,06:02,362.0
+633238,Slim Possible,2,Mike Holliman,Time,05:41,341.0
+633238,Slim Possible,3,Tori Wheatley,Reps,30,
+633238,Slim Possible,3,Mike Holliman,Reps,32,
+633238,Slim Possible,4,Tori Wheatley,Reps,378,
+633238,Slim Possible,4,Mike Holliman,Reps,366,
+633238,Slim Possible,5,Tori Wheatley,Time,14:06,846.0
+633238,Slim Possible,5,Mike Holliman,Time,11:05,665.0
+641322,The breakers baddies,1,Dylan  Fullwood,Reps,300,
+641322,The breakers baddies,1,Haley Booker,Reps,286,
+641322,The breakers baddies,2,Dylan  Fullwood,Time,05:45,345.0
+641322,The breakers baddies,2,Haley Booker,Time,05:47,347.0
+641322,The breakers baddies,3,Dylan  Fullwood,Reps,41,
+641322,The breakers baddies,3,Haley Booker,Reps,38,
+641322,The breakers baddies,4,Dylan  Fullwood,Reps,385,
+641322,The breakers baddies,4,Haley Booker,Reps,305,
+641322,The breakers baddies,5,Dylan  Fullwood,Time,09:26,566.0
+641322,The breakers baddies,5,Haley Booker,Time,08:43,523.0
+608867,Rowbi Wan & Princess Taia,1,Taia Harrison,Reps,308,
+608867,Rowbi Wan & Princess Taia,1,Nick Gifford,Reps,320,
+608867,Rowbi Wan & Princess Taia,2,Taia Harrison,Time,05:47,347.0
+608867,Rowbi Wan & Princess Taia,2,Nick Gifford,Time,06:56,416.0
+608867,Rowbi Wan & Princess Taia,3,Taia Harrison,Reps,33,
+608867,Rowbi Wan & Princess Taia,3,Nick Gifford,Reps,40,
+608867,Rowbi Wan & Princess Taia,4,Taia Harrison,Reps,436,
+608867,Rowbi Wan & Princess Taia,4,Nick Gifford,Reps,416,
+608867,Rowbi Wan & Princess Taia,5,Taia Harrison,Time,08:28,508.0
+608867,Rowbi Wan & Princess Taia,5,Nick Gifford,Time,10:33,633.0
+651241,MysteryBox,1,Katie Drotleff,Reps,312,
+651241,MysteryBox,1,Brandon Plumb,Reps,353,
+651241,MysteryBox,2,Katie Drotleff,Time,05:57,357.0
+651241,MysteryBox,2,Brandon Plumb,Time,06:01,361.0
+651241,MysteryBox,3,Katie Drotleff,Reps,26,
+651241,MysteryBox,3,Brandon Plumb,Reps,42,
+651241,MysteryBox,4,Katie Drotleff,Reps,373,
+651241,MysteryBox,4,Brandon Plumb,Reps,421,
+651241,MysteryBox,5,Katie Drotleff,Time,11:41,701.0
+651241,MysteryBox,5,Brandon Plumb,Time,11:43,703.0
+650704,Short Stacks and Big Snacks,1,Travis Laitar,Reps,329,
+650704,Short Stacks and Big Snacks,1,Julia Kaczmarek,Reps,276,
+650704,Short Stacks and Big Snacks,2,Travis Laitar,Time,05:49,349.0
+650704,Short Stacks and Big Snacks,2,Julia Kaczmarek,Time,06:25,385.0
+650704,Short Stacks and Big Snacks,3,Travis Laitar,Reps,39,
+650704,Short Stacks and Big Snacks,3,Julia Kaczmarek,Reps,40,
+650704,Short Stacks and Big Snacks,4,Travis Laitar,Reps,426,
+650704,Short Stacks and Big Snacks,4,Julia Kaczmarek,Reps,442,
+650704,Short Stacks and Big Snacks,5,Travis Laitar,Time,11:55,715.0
+650704,Short Stacks and Big Snacks,5,Julia Kaczmarek,Time,09:32,572.0
+633147,Muscle Mommy and Dan,1,Daniel Haberman,Reps,307,
+633147,Muscle Mommy and Dan,1,Kelsey Nisbett,Reps,301,
+633147,Muscle Mommy and Dan,2,Daniel Haberman,Time,05:30,330.0
+633147,Muscle Mommy and Dan,2,Kelsey Nisbett,Time,05:51,351.0
+633147,Muscle Mommy and Dan,3,Daniel Haberman,Reps,32,
+633147,Muscle Mommy and Dan,3,Kelsey Nisbett,Reps,31,
+633147,Muscle Mommy and Dan,4,Daniel Haberman,Reps,421,
+633147,Muscle Mommy and Dan,4,Kelsey Nisbett,Reps,370,
+633147,Muscle Mommy and Dan,5,Daniel Haberman,Time,07:38,458.0
+633147,Muscle Mommy and Dan,5,Kelsey Nisbett,Time,12:56,776.0
+633764,The Barbell Bullies,1,Jackson Allen,Reps,341,
+633764,The Barbell Bullies,1,Haley Strehlow,Reps,270,
+633764,The Barbell Bullies,2,Jackson Allen,Time,06:30,390.0
+633764,The Barbell Bullies,2,Haley Strehlow,Time,06:33,393.0
+633764,The Barbell Bullies,3,Jackson Allen,Reps,35,
+633764,The Barbell Bullies,3,Haley Strehlow,Reps,32,
+633764,The Barbell Bullies,4,Jackson Allen,Reps,415,
+633764,The Barbell Bullies,4,Haley Strehlow,Reps,419,
+633764,The Barbell Bullies,5,Jackson Allen,Time,08:46,526.0
+633764,The Barbell Bullies,5,Haley Strehlow,Time,07:43,463.0
+651393,Beef Cakes,1,Erik Delosh,Reps,355,
+651393,Beef Cakes,1,Lena Riportella,Reps,290,
+651393,Beef Cakes,2,Erik Delosh,Time,05:59,359.0
+651393,Beef Cakes,2,Lena Riportella,Time,06:03,363.0
+651393,Beef Cakes,3,Erik Delosh,Reps,34,
+651393,Beef Cakes,3,Lena Riportella,Reps,39,
+651393,Beef Cakes,4,Erik Delosh,Reps,425,
+651393,Beef Cakes,4,Lena Riportella,Reps,425,
+651393,Beef Cakes,5,Erik Delosh,Time,12:30,750.0
+651393,Beef Cakes,5,Lena Riportella,Time,13:56,836.0
+650724,Challenge Chasers,1,Kayla Clair,Reps,305,
+650724,Challenge Chasers,1,Conner Martin,Reps,345,
+650724,Challenge Chasers,2,Kayla Clair,Time,06:28,388.0
+650724,Challenge Chasers,2,Conner Martin,Time,07:08,428.0
+650724,Challenge Chasers,3,Kayla Clair,Reps,25,
+650724,Challenge Chasers,3,Conner Martin,Reps,43,
+650724,Challenge Chasers,4,Kayla Clair,Reps,425,
+650724,Challenge Chasers,4,Conner Martin,Reps,439,
+650724,Challenge Chasers,5,Kayla Clair,Time,12:53,773.0
+650724,Challenge Chasers,5,Conner Martin,Time,10:26,626.0
+633807,The Beards,1,Brandon Rocco,Reps,304,
+633807,The Beards,1,Vanessa Mcclintock,Reps,328,
+633807,The Beards,2,Brandon Rocco,Time,06:24,384.0
+633807,The Beards,2,Vanessa Mcclintock,Time,05:53,353.0
+633807,The Beards,3,Brandon Rocco,Reps,32,
+633807,The Beards,3,Vanessa Mcclintock,Reps,35,
+633807,The Beards,4,Brandon Rocco,Reps,367,
+633807,The Beards,4,Vanessa Mcclintock,Reps,470,
+633807,The Beards,5,Brandon Rocco,Time,13:40,820.0
+633807,The Beards,5,Vanessa Mcclintock,Time,09:11,551.0
+471923,Fed Hill’s Finest,1,Grant Zaro,Reps,326,
+471923,Fed Hill’s Finest,1,HANA MACHOVER,Reps,281,
+471923,Fed Hill’s Finest,2,Grant Zaro,Time,05:46,346.0
+471923,Fed Hill’s Finest,2,HANA MACHOVER,Time,06:01,361.0
+471923,Fed Hill’s Finest,3,Grant Zaro,Reps,43,
+471923,Fed Hill’s Finest,3,HANA MACHOVER,Reps,26,
+471923,Fed Hill’s Finest,4,Grant Zaro,Reps,376,
+471923,Fed Hill’s Finest,4,HANA MACHOVER,Reps,422,
+471923,Fed Hill’s Finest,5,Grant Zaro,Time,11:08,668.0
+471923,Fed Hill’s Finest,5,HANA MACHOVER,Time,10:55,655.0
+642931,Goldfish extra cheddar,1,Hayden Hamilton,Reps,327,
+642931,Goldfish extra cheddar,1,Bella Knight,Reps,264,
+642931,Goldfish extra cheddar,2,Hayden Hamilton,Time,05:25,325.0
+642931,Goldfish extra cheddar,2,Bella Knight,Time,06:20,380.0
+642931,Goldfish extra cheddar,3,Hayden Hamilton,Reps,40,
+642931,Goldfish extra cheddar,3,Bella Knight,Reps,36,
+642931,Goldfish extra cheddar,4,Hayden Hamilton,Reps,401,
+642931,Goldfish extra cheddar,4,Bella Knight,Reps,386,
+642931,Goldfish extra cheddar,5,Hayden Hamilton,Time,11:10,670.0
+642931,Goldfish extra cheddar,5,Bella Knight,Time,13:50,830.0
+649628,Long Distance Besties,1,Mahmoud Elzayat,Reps,326,
+649628,Long Distance Besties,1,Demi Delorenzo,Reps,281,
+649628,Long Distance Besties,2,Mahmoud Elzayat,Time,06:09,369.0
+649628,Long Distance Besties,2,Demi Delorenzo,Time,05:48,348.0
+649628,Long Distance Besties,3,Mahmoud Elzayat,Reps,38,
+649628,Long Distance Besties,3,Demi Delorenzo,Reps,37,
+649628,Long Distance Besties,4,Mahmoud Elzayat,Reps,378,
+649628,Long Distance Besties,4,Demi Delorenzo,Reps,443,
+649628,Long Distance Besties,5,Mahmoud Elzayat,Time,14:24,864.0
+649628,Long Distance Besties,5,Demi Delorenzo,Time,11:58,718.0
+645672,CFS Sweatz,1,Ty Cedeno,Reps,350,
+645672,CFS Sweatz,1,Hailey Badaracco,Reps,302,
+645672,CFS Sweatz,2,Ty Cedeno,Time,05:36,336.0
+645672,CFS Sweatz,2,Hailey Badaracco,Time,07:00,420.0
+645672,CFS Sweatz,3,Ty Cedeno,Reps,33,
+645672,CFS Sweatz,3,Hailey Badaracco,Reps,40,
+645672,CFS Sweatz,4,Ty Cedeno,Reps,354,
+645672,CFS Sweatz,4,Hailey Badaracco,Reps,367,
+645672,CFS Sweatz,5,Ty Cedeno,Time,12:45,765.0
+645672,CFS Sweatz,5,Hailey Badaracco,Time,12:36,756.0
+649996,Hungry Like a Wolf,1,Todd Wise,Reps,286,
+649996,Hungry Like a Wolf,1,Sophia Natale,Reps,298,
+649996,Hungry Like a Wolf,2,Todd Wise,Time,06:09,369.0
+649996,Hungry Like a Wolf,2,Sophia Natale,Time,05:34,334.0
+649996,Hungry Like a Wolf,3,Todd Wise,Reps,29,
+649996,Hungry Like a Wolf,3,Sophia Natale,Reps,34,
+649996,Hungry Like a Wolf,4,Todd Wise,Reps,423,
+649996,Hungry Like a Wolf,4,Sophia Natale,Reps,431,
+649996,Hungry Like a Wolf,5,Todd Wise,Time,14:00,840.0
+649996,Hungry Like a Wolf,5,Sophia Natale,Time,13:26,806.0
+633557,Young & Slow,1,Josh Tenpenny,Reps,313,
+633557,Young & Slow,1,Sydney Heim,Reps,311,
+633557,Young & Slow,2,Josh Tenpenny,Time,06:45,405.0
+633557,Young & Slow,2,Sydney Heim,Time,05:40,340.0
+633557,Young & Slow,3,Josh Tenpenny,Reps,17,
+633557,Young & Slow,3,Sydney Heim,Reps,39,
+633557,Young & Slow,4,Josh Tenpenny,Reps,470,
+633557,Young & Slow,4,Sydney Heim,Reps,436,
+633557,Young & Slow,5,Josh Tenpenny,Time,-,
+633557,Young & Slow,5,Sydney Heim,Time,-,
+634786,Twerk N’ Jerk,1,Joyce Rodrigues,Reps,271,
+634786,Twerk N’ Jerk,1,LA Anderson,Reps,310,
+634786,Twerk N’ Jerk,2,Joyce Rodrigues,Time,06:02,362.0
+634786,Twerk N’ Jerk,2,LA Anderson,Time,05:50,350.0
+634786,Twerk N’ Jerk,3,Joyce Rodrigues,Reps,41,
+634786,Twerk N’ Jerk,3,LA Anderson,Reps,32,
+634786,Twerk N’ Jerk,4,Joyce Rodrigues,Reps,436,
+634786,Twerk N’ Jerk,4,LA Anderson,Reps,330,
+634786,Twerk N’ Jerk,5,Joyce Rodrigues,Time,11:25,685.0
+634786,Twerk N’ Jerk,5,LA Anderson,Time,14:23,863.0
+651379,Liebz of Steel,1,Zach Liebowitz,Reps,350,
+651379,Liebz of Steel,1,ALEX STEEL,Reps,268,
+651379,Liebz of Steel,2,Zach Liebowitz,Time,05:30,330.0
+651379,Liebz of Steel,2,ALEX STEEL,Time,07:02,422.0
+651379,Liebz of Steel,3,Zach Liebowitz,Reps,46,
+651379,Liebz of Steel,3,ALEX STEEL,Reps,19,
+651379,Liebz of Steel,4,Zach Liebowitz,Reps,462,
+651379,Liebz of Steel,4,ALEX STEEL,Reps,315,
+651379,Liebz of Steel,5,Zach Liebowitz,Time,07:57,477.0
+651379,Liebz of Steel,5,ALEX STEEL,Time,15:07,907.0
+622803,Bangkok Buns & American Guns,1,Matt Cass,Reps,323,
+622803,Bangkok Buns & American Guns,1,Uracha Teerawanitsan,Reps,246,
+622803,Bangkok Buns & American Guns,2,Matt Cass,Time,06:13,373.0
+622803,Bangkok Buns & American Guns,2,Uracha Teerawanitsan,Time,06:55,415.0
+622803,Bangkok Buns & American Guns,3,Matt Cass,Reps,55,
+622803,Bangkok Buns & American Guns,3,Uracha Teerawanitsan,Reps,40,
+622803,Bangkok Buns & American Guns,4,Matt Cass,Reps,-,
+622803,Bangkok Buns & American Guns,4,Uracha Teerawanitsan,Reps,-,
+622803,Bangkok Buns & American Guns,5,Matt Cass,Time,-,
+622803,Bangkok Buns & American Guns,5,Uracha Teerawanitsan,Time,-,
+633598,IronWolf OGs,1,Nitzan Halcomb,Reps,290,
+633598,IronWolf OGs,1,STEVEN HALCOMB,Reps,321,
+633598,IronWolf OGs,2,Nitzan Halcomb,Time,06:16,376.0
+633598,IronWolf OGs,2,STEVEN HALCOMB,Time,05:53,353.0
+633598,IronWolf OGs,3,Nitzan Halcomb,Reps,16,
+633598,IronWolf OGs,3,STEVEN HALCOMB,Reps,27,
+633598,IronWolf OGs,4,Nitzan Halcomb,Reps,360,
+633598,IronWolf OGs,4,STEVEN HALCOMB,Reps,382,
+633598,IronWolf OGs,5,Nitzan Halcomb,Time,12:17,737.0
+633598,IronWolf OGs,5,STEVEN HALCOMB,Time,13:29,809.0
+636177,Cruz Control,1,Brandon Cruz,Reps,263,
+636177,Cruz Control,1,Rachel Cruz,Reps,317,
+636177,Cruz Control,2,Brandon Cruz,Time,07:09,429.0
+636177,Cruz Control,2,Rachel Cruz,Time,06:07,367.0
+636177,Cruz Control,3,Brandon Cruz,Reps,30,
+636177,Cruz Control,3,Rachel Cruz,Reps,31,
+636177,Cruz Control,4,Brandon Cruz,Reps,367,
+636177,Cruz Control,4,Rachel Cruz,Reps,385,
+636177,Cruz Control,5,Brandon Cruz,Time,14:00,840.0
+636177,Cruz Control,5,Rachel Cruz,Time,09:05,545.0
+651389,HEE-HAW,1,Nicholas Sierotko,Reps,348,
+651389,HEE-HAW,1,JESSICA WEBSTER,Reps,282,
+651389,HEE-HAW,2,Nicholas Sierotko,Time,05:56,356.0
+651389,HEE-HAW,2,JESSICA WEBSTER,Time,07:05,425.0
+651389,HEE-HAW,3,Nicholas Sierotko,Reps,33,
+651389,HEE-HAW,3,JESSICA WEBSTER,Reps,24,
+651389,HEE-HAW,4,Nicholas Sierotko,Reps,-,
+651389,HEE-HAW,4,JESSICA WEBSTER,Reps,-,
+651389,HEE-HAW,5,Nicholas Sierotko,Time,-,
+651389,HEE-HAW,5,JESSICA WEBSTER,Time,-,
+633199,Held Together by Aches and Gains,1,Steviann Fulton,Reps,288,
+633199,Held Together by Aches and Gains,1,Patrick Beckman,Reps,300,
+633199,Held Together by Aches and Gains,2,Steviann Fulton,Time,06:18,378.0
+633199,Held Together by Aches and Gains,2,Patrick Beckman,Time,06:37,397.0
+633199,Held Together by Aches and Gains,3,Steviann Fulton,Reps,23,
+633199,Held Together by Aches and Gains,3,Patrick Beckman,Reps,37,
+633199,Held Together by Aches and Gains,4,Steviann Fulton,Reps,343,
+633199,Held Together by Aches and Gains,4,Patrick Beckman,Reps,365,
+633199,Held Together by Aches and Gains,5,Steviann Fulton,Time,-,
+633199,Held Together by Aches and Gains,5,Patrick Beckman,Time,-,
+640480,Willy GOATs,1,Dylan Kowalski,Reps,300,
+640480,Willy GOATs,1,Jacob Wilson,Reps,343,
+640480,Willy GOATs,2,Dylan Kowalski,Time,-,
+640480,Willy GOATs,2,Jacob Wilson,Time,-,
+640480,Willy GOATs,3,Dylan Kowalski,Reps,-,
+640480,Willy GOATs,3,Jacob Wilson,Reps,-,
+640480,Willy GOATs,4,Dylan Kowalski,Reps,-,
+640480,Willy GOATs,4,Jacob Wilson,Reps,-,
+640480,Willy GOATs,5,Dylan Kowalski,Time,-,
+640480,Willy GOATs,5,Jacob Wilson,Time,-,
+638162,CrossFit Derive Straw Hats,1,Deion Robinson,Reps,-,
+638162,CrossFit Derive Straw Hats,1,Shantel Lund,Reps,-,
+638162,CrossFit Derive Straw Hats,2,Deion Robinson,Time,-,
+638162,CrossFit Derive Straw Hats,2,Shantel Lund,Time,-,
+638162,CrossFit Derive Straw Hats,3,Deion Robinson,Reps,-,
+638162,CrossFit Derive Straw Hats,3,Shantel Lund,Reps,-,
+638162,CrossFit Derive Straw Hats,4,Deion Robinson,Reps,-,
+638162,CrossFit Derive Straw Hats,4,Shantel Lund,Reps,-,
+638162,CrossFit Derive Straw Hats,5,Deion Robinson,Time,-,
+638162,CrossFit Derive Straw Hats,5,Shantel Lund,Time,-,
+651457,Croasfit Jolly Springs,1,David Villari,Reps,-,
+651457,Croasfit Jolly Springs,1,Anna Dunn,Reps,-,
+651457,Croasfit Jolly Springs,2,David Villari,Time,-,
+651457,Croasfit Jolly Springs,2,Anna Dunn,Time,-,
+651457,Croasfit Jolly Springs,3,David Villari,Reps,-,
+651457,Croasfit Jolly Springs,3,Anna Dunn,Reps,-,
+651457,Croasfit Jolly Springs,4,David Villari,Reps,-,
+651457,Croasfit Jolly Springs,4,Anna Dunn,Reps,-,
+651457,Croasfit Jolly Springs,5,David Villari,Time,-,
+651457,Croasfit Jolly Springs,5,Anna Dunn,Time,-,
